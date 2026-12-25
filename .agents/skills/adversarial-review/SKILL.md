@@ -84,7 +84,8 @@ Check these whenever affected, directly or indirectly:
   disabled by default.
 - **Workflows stay pinned and least-privilege.** `contents: read` at the top,
   extra permissions per job with the reason; every action pinned to a full
-  commit SHA with a `# vX.Y.Z` comment; inputs reach shell through `env:`.
+  commit SHA with a `# vX.Y.Z` comment (except the maintainer's own ai-code-review,
+  at `@v1` in `ai-review.yaml`); inputs reach shell through `env:`.
 - **Commit type matches whether it ships.** `svu` derives the release from the
   commits since the last tag, and every commit lands as it is (merge commits).
   What ships is the playbook: a change to what it does on a machine (a role,
